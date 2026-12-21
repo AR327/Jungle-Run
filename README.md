@@ -1,25 +1,29 @@
 # Jungle Run
 
-Jungle Run is a 2D endless-runner game written in C++ with the iGraphics framework. Collect coins, avoid monsters, and try to beat the high score.
+A 2D jungle shooting game in C++, built as a university team project (April 2024).
 
-## Requirements
+**Stack:** C++, OpenGL (GLUT), the iGraphics library, Visual Studio
 
-- Windows
-- Visual Studio 2013, or a Visual Studio version that supports the Visual C++ v120 toolset
-- The iGraphics, GLUT, OpenGL, and GLaux dependencies included in the `B` project folder
+## What it does
+- A hero who runs, jumps and shoots through the jungle.
+- Monsters to shoot, coins to collect, a score and saved high scores.
+- A start menu with about and instruction pages.
 
-## Build and run
+[Add 2-3 screenshots or a short GIF here: menu, gameplay]
 
-1. Open `B.sln` in Visual Studio.
-2. Select the **Debug** configuration and **Win32** platform.
-3. Build and run the `B` project.
+## Team
+- Faiyaz Ahmed Rabbi ([@AR327](https://github.com/AR327))
+- Nishi Kanta Paul ([@Nishi-Kanta-Paul](https://github.com/Nishi-Kanta-Paul))
+- Maruf Rusafi Arnob([@Rusafi](https://github.com/Rusafi))
+- Kazi Atiqur Rahman([@kaz1at19ur](https://github.com/kaz1at19ur))
+## My contribution (Faiyaz)
+- Hero movement and jumping.
+- Shooting (bullets).
+- Monsters and collision detection.
+- The menu, about and instruction pages.
 
-The game loads images, audio, and `highscore.txt` by relative path. Run it with the `B` folder as its working directory so those files can be found.
+## Run it locally
+1. Install Visual Studio (the project uses the v120 toolset, so Visual Studio 2013, or retarget it in the project settings).
+2. Open `B.sln`, build and run. The game runs on Windows.
 
-## Controls
-
-- **Up arrow**: jump
-- **Left / Right arrows**: move
-- **S**: fire
-- **M**: toggle music
-- **B**: return to the menu
+[Add the game controls here]
